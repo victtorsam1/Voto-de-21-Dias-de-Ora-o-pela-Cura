@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-gold: #C49A3C;
+  --color-gold-light: #FBF5E6;
+  --color-gold-dark: #7A6030;
+  --color-primary: #1A1A1A;
+}
+

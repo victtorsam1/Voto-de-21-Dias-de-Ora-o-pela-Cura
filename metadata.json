@@ -1,0 +1,6 @@
+{
+  "name": "21 Dias de Oração",
+  "description": "Programa Espiritual Católico de 21 Dias de Oração pela cura, bênçãos e intercessões.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
