@@ -180,8 +180,7 @@ export default function App() {
   };
 
   const handleOpenCheckout = () => {
-    setCheckoutStep('info');
-    setIsCheckoutOpen(true);
+    window.location.href = 'https://pay.kiwify.com.br/tk82k6p';
   };
 
   const submitCheckoutInfo = (e: React.FormEvent) => {
